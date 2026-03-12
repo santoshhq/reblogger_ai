@@ -1,0 +1,18 @@
+[project]
+name = "rebloggerai"
+version = "0.1.0"
+description = "AI-powered technical blog generator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.20",
+    "langchain-groq>=0.3.3",
+    "langchain-google-genai>=2.0.8",
+    "langgraph>=0.2.67",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.10.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
